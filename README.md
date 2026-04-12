@@ -10,6 +10,8 @@ This project focuses on minimizing waiting time in a female restroom located on 
 ## How to Run
 [Process.txt](Process.txt)
 
+## Optimization Model Outputs
+
 ### Tables (`outputs/tables/`)
 | File | Description |
 |------|-------------|
