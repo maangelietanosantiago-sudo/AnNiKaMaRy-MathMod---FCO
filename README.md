@@ -12,26 +12,4 @@ This project focuses on minimizing waiting time in a female restroom located on 
 - Access to MATLAB Online: https://matlab.mathworks.com
 
 ## Process
-
-## 1. Download the Project Files
-- Click the **code** butoon in this repository
-- Select **Download ZIP**
-- Extract the downloaded ZIP file to your computer
-## 2. Open MATLAB online
-- Go to: https://matlab.mathworks.com  
-- Log in with your MathWorks account
-## 3. Upload the Files
-- Click **Upload** inside the MATLAB online
-- Select your extracted project folder
-- Wait for all files to upload
-## 4. Go to the Folder
-- Use the file panel to locate and open your project directory
-## 5. Excute the Project
-- Open `main.m`
-- Press the **Run** button
-
-
-**Or** simply enter the following in the command window:
-```matlab
-  main
-  
+[Process.txt](Process.txt) 
