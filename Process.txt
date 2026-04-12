@@ -1,8 +1,8 @@
 Step by Step
 
 1. Download the Project Files
-- Click the **code** butoon in this repository
-- Select **Download ZIP**
+- Click the code button in this repository
+- Select Download ZIP
 - Extract the downloaded ZIP file to your computer
 
 2. Open MATLAB online
@@ -10,7 +10,7 @@ Step by Step
 - Log in with your MathWorks account
 
 3. Upload the Files
-- Click **Upload** inside the MATLAB online
+- Click Upload inside the MATLAB online
 - Select your extracted project folder
 - Wait for all files to upload
 
@@ -19,9 +19,9 @@ Step by Step
 
 5. Excute the Project
 - Open `main.m`
-- Press the **Run** button
+- Press the Run button
 
-**Or** simply enter the following in the command window:
+  Or simply enter the following in the command window:
 ```matlab
   main
   
