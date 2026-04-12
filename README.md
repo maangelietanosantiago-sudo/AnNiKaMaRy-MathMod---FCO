@@ -28,9 +28,9 @@ This project focuses on minimizing waiting time in a female restroom located on 
 | `line_graph.jpeg` | Waiting time reduction trend|
 
 ## Folder Structure
-- data/ — Raw input dataset (.csv)
-- src/figures/ — Line graph, Iteration graph (Visualization)
-- src/optimization/ — INLP Model
-- src/tables/ — Survey summary, Model parameters, Constraints, Comparison, Iterations 
-- outputs/tables/ — Exported result tables (.csv)
-- outputs/figures/ — Generated figures (.jpeg)
+- `data/` — Raw input dataset (.csv)
+- `src/figures/` — Line graph, Iteration graph (Visualization)
+- `src/optimization/` — INLP Model
+- `src/tables/` — Survey summary, Model parameters, Constraints, Comparison, Iterations 
+- `outputs/tables/` — Exported result tables (.csv)
+- `outputs/figures/` — Generated figures (.jpeg)
