@@ -13,7 +13,11 @@ This project focuses on minimizing waiting time in a female restroom located on 
 ### Tables (`outputs/tables/`)
 | File | Description |
 |------|-------------|
-| `.csv` | here descip|
-| `.csv` | here descrip |
-| `.csv` | ...|
-| `.csv` |...|
+| `waiting_time_comparison.csv` | here descip|
+| `survey_summary.csv` | here descrip |
+| `model_parameters.csv` | ...|
+| `iteration_results.csv` |...|
+| `constraints.csv`  | ...|
+
+
+
