@@ -21,7 +21,7 @@ This project focuses on minimizing waiting time in a female restroom located on 
 | `survey_summary.csv` |Summary of survey responses|
 | `waiting_time_comparison.csv` | Waiting time comparison between configurations|
 
-### Plots (`outputs/plots/`)
+### Plots (`outputs/figures/`)
 | File | Description |
 |------|-------------|
 | `iteration_graph.jpeg` | Iteration results|
@@ -33,4 +33,4 @@ This project focuses on minimizing waiting time in a female restroom located on 
 - src/optimization/ — INLP Model
 - src/tables/ — Survey summary, Model parameters, Constraints, Comparison, Iterations 
 - outputs/tables/ — Exported result tables (.csv)
-- outputs/graphs/ — Generated figures (.jpeg)
+- outputs/figures/ — Generated figures (.jpeg)
