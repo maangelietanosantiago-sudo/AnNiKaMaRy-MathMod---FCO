@@ -7,3 +7,10 @@ This project focuses on minimizing waiting time in a female restroom located on 
 [SetupRequirements.txt](SetupRequirements.txt)
 ## How to Run
 [Process.txt](Process.txt)
+### Tables (`outputs/tables/`)
+| File | Description |
+|------|-------------|
+| `.csv` | here descip|
+| `.csv` | here descrip |
+| `.csv` | ...|
+| `.csv` |...|
