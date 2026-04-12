@@ -1,0 +1,7 @@
+Parameter,Description,Value
+Dstall,Number of stall users,37
+Dsink,Number of sink users,31
+Stall service time,Average stall usage,2 minutes
+Sink service time,Average sink usage,1 minute
+Existing stalls,Current restroom stalls,5
+Existing sinks,Current sink stalls,4

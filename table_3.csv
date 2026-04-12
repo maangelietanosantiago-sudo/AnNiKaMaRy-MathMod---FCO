@@ -1,0 +1,6 @@
+Constraint Type,Mathematical Form,Description
+Facility constraint (stall),x ≥ 5,Minimum number of toilet stalls
+Facility constraint (sink),y ≥ 4,Minimum number of sinks
+Stall capacity,30x ≥ 28,Stalls must serve peak users
+Sink capacity,60y ≥ 24,Sinks must serve users
+Integer condition,"x, y ∈ Z+",Facilities must be whole numbers
