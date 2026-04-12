@@ -19,5 +19,9 @@ This project focuses on minimizing waiting time in a female restroom located on 
 | `iteration_results.csv` |...|
 | `constraints.csv`  | ...|
 
-
+### Plots (`outputs/plots/`)
+| File | Description |
+|------|-------------|
+| `iteration_graph.jpeg` | description here |
+|`line_graph.jpeg` | description here |
 
