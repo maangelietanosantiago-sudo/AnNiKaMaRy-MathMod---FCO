@@ -1,4 +1,4 @@
-# Females's Restroom Waiting Time Optimization Using INLP
+# Female Restroom Waiting Time Optimization Using INLP
 ### Mathematical Modeling FCO – BSM AS 3B
 
 ## Project Overview
