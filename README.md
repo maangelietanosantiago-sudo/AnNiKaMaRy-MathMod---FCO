@@ -12,4 +12,4 @@ This project focuses on minimizing waiting time in a female restroom located on 
 - Access to MATLAB Online: https://matlab.mathworks.com
 
 ## Process
-[Process.txt](Process.txt) 
+Click here to view the **Process**: [Process.txt](Process.txt) 
