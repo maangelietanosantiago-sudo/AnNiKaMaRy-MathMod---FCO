@@ -5,11 +5,7 @@
 This project focuses on minimizing waiting time in a female restroom located on the second floor of Federizo Hall at Bulacan State University. The study applies Integer Nonlinear Programming (INLP) and the Enumeration Method to determine the optimal number of toilet stalls and sinks based on actual user demand. Data was collected through an online survey among female students in the Bachelor of Science in Mathematics program. The goal is to reduce congestion during peak periods (between classes) and improve restroom efficiency.
 
 ## Setup Requirements 
+[SetupRequirements.txt](SetupRequirements.txt) 
 
-- Any web browser
-- Mathworks Account
-- Stable Internet Connection
-- Access to MATLAB Online: https://matlab.mathworks.com
-
-## Process
-Open the file: [Process.txt](Process.txt) 
+## How to Run:
+[Process.txt](Process.txt) 
